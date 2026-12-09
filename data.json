@@ -1,0 +1,12 @@
+{
+  "eventi": [
+    {
+      "id": "gmail_consegna_progetto_inf",
+      "titolo": "Email: Consegna Progetto Informatica",
+      "data": "2026-11-04",
+      "ora": "23:59",
+      "fonte": "Gmail",
+      "descrizione": "Email ricevuta dal docente: Ricordarsi di caricare la documentazione completa entro stasera."
+    }
+  ]
+}
